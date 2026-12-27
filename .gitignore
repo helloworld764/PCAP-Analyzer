@@ -1,0 +1,20 @@
+# Виртуальные окружения и кэш Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Резервные копии
+*.bak
+
+# По умолчанию не добавляем захваты трафика в Git
+*.pcap
+*.pcapng
+*.cap
+
+# Учебные примеры для README и автотеста
+!captures/site-up.pcap
+!captures/nxdomain.pcap
+!captures/site-down.pcap
+!captures/two-attempts.pcap
